@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+/minimalist-investigative-motion-graphics.mp4
+/minimalist-investigative-motion-graphics-export-enabled.zip
